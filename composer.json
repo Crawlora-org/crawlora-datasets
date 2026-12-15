@@ -1,0 +1,44 @@
+{
+  "name": "crawlora/datasets",
+  "description": "PHP client for Crawlora's hosted Datasets API. Access dataset catalogues, record search and lookup, facets, and dataset-specific summaries.",
+  "keywords": [
+    "crawlora",
+    "api-client",
+    "sdk",
+    "web-scraping",
+    "scraping-api",
+    "datasets",
+    "datasets-api",
+    "datasets-scraper",
+    "datasets-data",
+    "datasets-dataset-catalogues",
+    "datasets-record-search-lookup",
+    "datasets-facets",
+    "datasets-dataset-specific-summaries"
+  ],
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Crawlora\\Datasets\\": "php/src/Crawlora/Datasets/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Crawlora\\Datasets\\Tests\\": "php/tests/"
+    }
+  },
+  "scripts": {
+    "test": "php php/tests/client_test.php"
+  },
+  "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=datasets-php-homepage",
+  "support": {
+    "source": "https://github.com/Crawlora-org/crawlora-datasets",
+    "docs": "https://github.com/Crawlora-org/crawlora-datasets/blob/main/php/README.md"
+  }
+}
